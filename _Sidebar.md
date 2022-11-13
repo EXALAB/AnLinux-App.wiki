@@ -11,3 +11,4 @@
 * [[Is it possible to install multiple distro on a device ?]]
 * [[Guide to solve Proot signal 6, or function not implemented error]]
 * [[Rooted-users:-How-to-solve-pulseaudio-error]]
+* [[vncserver-start:-command-not-found]]
