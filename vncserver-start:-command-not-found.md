@@ -1,7 +1,5 @@
 ### This is NOT A BUG!
 
-This issue have been leaved for a long time for user to discuss, recently there are some **funny** review on Play Store, so I guess I would write the solution here.
-
 If you are getting vncserver-start command not found error:
 
 1. **Check if you run this command inside distro**, you should run this command in distro after start it with ./start-*.sh , **DO NOT run this command without starting distro first.** Most error fall into this category :confused:
